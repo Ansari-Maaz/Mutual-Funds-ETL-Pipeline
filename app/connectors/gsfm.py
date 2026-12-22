@@ -58,6 +58,7 @@ class GsfmConnector(BaseConnector):
         download_gsfm_prices()
         output: dict[str, dict[str, Any]] = {}
         self._rejects = []
+        excluded = []
         with (RAW / "gsfm_unit_prices.csv").open("r", encoding="utf-8-sig", newline="") as stream:
             reader = csv.DictReader(stream)
             required = {"fund", "code", "as_at_date", "nav_price"}
@@ -69,7 +70,9 @@ class GsfmConnector(BaseConnector):
                 # GSFM's combined export spans fund classes and currencies. Only
                 # accept rows whose published name states the denomination.
                 if "(AUD)" not in name:
-                    self._rejects.append({"code": code, "reason": "currency not explicit in source fund name"})
+                    # Out-of-scope currency rows are not malformed NAVs.
+                    # Retain audit evidence, without penalizing the valid AUD feed.
+                    excluded.append({"code": code, "reason": "currency not explicit in source fund name"})
                     continue
                 try:
                     valuation_date = date.fromisoformat(row["as_at_date"])
@@ -87,6 +90,7 @@ class GsfmConnector(BaseConnector):
                 fund["_navs"].append({"source_fund_id": code, "valuation_date": valuation_date.isoformat(),
                     "nav": str(nav), "currency": "AUD"})
         self._records = list(output.values())
+        (REPORTS / "gsfm_excluded_records.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in excluded))
         (REPORTS / "gsfm_rejected_records.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in self._rejects))
 
     def check_availability(self) -> dict[str, Any]:
