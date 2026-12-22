@@ -1,6 +1,6 @@
 import os
 from datetime import date, datetime, timezone
-from sqlalchemy import update
+from sqlalchemy import update, text
 from sqlalchemy.dialects.postgresql import insert
 from pydantic import ValidationError
 from app.db.session import SessionLocal
@@ -16,6 +16,17 @@ def max_reject_rate() -> float:
         return 0.5
 
 
+def check_database_budget(session) -> None:
+    """Optional hosted storage guard, with headroom for indexes and rollback."""
+    raw = os.getenv("ETL_DB_MAX_BYTES")
+    if not raw:
+        return
+    limit = int(raw)
+    size = session.execute(text("SELECT pg_database_size(current_database())")).scalar_one()
+    if size >= limit:
+        raise RuntimeError(f"Hosted storage guard: {size} bytes >= {limit}; ingestion paused")
+
+
 def run_connector(source_id: str, connector_type, *, start_date: date | None=None, end_date: date | None=None) -> dict:
     connector=connector_type()
     if not isinstance(getattr(connector,"_rejects",None),list): connector._rejects=[]
@@ -23,6 +34,7 @@ def run_connector(source_id: str, connector_type, *, start_date: date | None=Non
     # Ensure the FK target and the run row are durable before extraction. A
     # connector failure must still leave an auditable failed run.
     with SessionLocal() as session:
+        check_database_budget(session)
         source_stmt=insert(Source).values(source_id=source_id,country_code=meta["country_code"],organization=meta["organization"],source_name=meta["source_name"],endpoint_url=meta.get("endpoint_url"),verification_status="Discovered",integration_status="In Progress",license_status=meta.get("license_status","Unknown"))
         source_stmt=source_stmt.on_conflict_do_update(index_elements=[Source.source_id],set_={"organization":source_stmt.excluded.organization,"source_name":source_stmt.excluded.source_name,"endpoint_url":source_stmt.excluded.endpoint_url})
         session.execute(source_stmt)
@@ -45,6 +57,7 @@ def run_connector(source_id: str, connector_type, *, start_date: date | None=Non
             batch=[]
             def load_batch(records):
                 nonlocal extracted,loaded,navs_loaded
+                check_database_budget(session)
                 prepared_by_id={}
                 for raw in records:
                     extracted+=1
@@ -83,6 +96,7 @@ def run_connector(source_id: str, connector_type, *, start_date: date | None=Non
                 for offset in range(0,len(nav_batch),4000):
                     upsert_navs_batch(session,nav_batch[offset:offset+4000])
                 navs_loaded+=len(nav_batch)
+                check_database_budget(session)
             for raw in connector.extract_funds(start_date,end_date):
                 batch.append(raw)
                 if len(batch)>=300:
@@ -94,6 +108,7 @@ def run_connector(source_id: str, connector_type, *, start_date: date | None=Non
                 raise RuntimeError(f"Reject rate {rejected}/{attempted} exceeds ETL_MAX_REJECT_RATE={max_reject_rate()}; nothing was committed")
             run.status="Succeeded"; run.records_extracted=extracted; run.records_loaded=loaded; run.records_rejected=len(connector._rejects); run.finished_at=datetime.now(timezone.utc)
             session.execute(insert(Source).values(source_id=source_id,country_code=meta["country_code"],organization=meta["organization"],source_name=meta["source_name"],endpoint_url=meta.get("endpoint_url"),verification_status="Usable Fund Data Confirmed" if extracted else "Accessible — No Fund Data",integration_status="Integrated" if extracted else "Tested",license_status=meta.get("license_status","Unknown")).on_conflict_do_update(index_elements=[Source.source_id],set_={"verification_status":"Usable Fund Data Confirmed" if extracted else "Accessible — No Fund Data","integration_status":"Integrated" if extracted else "Tested"}))
+            check_database_budget(session)
             session.commit()
             return {"source_id":source_id,"status":"Succeeded","records_extracted":extracted,"records_loaded":loaded,
               "navs_loaded":navs_loaded,"rejected_records":len(connector._rejects)}
