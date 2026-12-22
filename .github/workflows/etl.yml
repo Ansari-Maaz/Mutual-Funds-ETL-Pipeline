@@ -68,12 +68,13 @@ jobs:
         run: python -m app.cli sync-sources
 
       - name: Refresh US NAV fallback data
-        if: ${{ !inputs.verify_only }}
+        # Pushes verify the official source without unnecessary Yahoo requests.
+        if: ${{ !inputs.verify_only && github.event_name != 'push' }}
         timeout-minutes: 20
         run: python scripts/refresh_us_yahoo_batch_navs.py
 
       - name: Load recent US mutual fund NAV fallback
-        if: ${{ !inputs.verify_only }}
+        if: ${{ !inputs.verify_only && github.event_name != 'push' }}
         timeout-minutes: 25
         run: |
           python -u - <<'PY'
