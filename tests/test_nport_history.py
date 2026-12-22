@@ -23,13 +23,19 @@ def test_latest_amendment_wins_without_discarding_older_report_dates():
 
 
 def test_recent_filings_respects_lookback_and_keeps_amended_nport(monkeypatch):
+    class FixedDate(date):
+        @classmethod
+        def today(cls):
+            return cls(2026, 11, 1)
+
+    monkeypatch.setattr("app.holdings.sec_nport.date", FixedDate)
     payload = {
         "filings": {"recent": {
-            "form": ["NPORT-P", "NPORT-P/A", "N-CSR"],
-            "filingDate": ["2026-10-01", "2026-10-20", "2026-10-21"],
-            "primaryDocument": ["one.xml", "two.xml", "three.xml"],
-            "accessionNumber": ["0001-26-000001", "0001-26-000002", "0001-26-000003"],
-            "reportDate": ["2026-09-30", "2026-09-30", "2026-09-30"],
+            "form": ["NPORT-P", "NPORT-P/A", "N-CSR", "NPORT-P"],
+            "filingDate": ["2026-10-01", "2026-10-20", "2026-10-21", "2026-08-30"],
+            "primaryDocument": ["one.xml", "two.xml", "three.xml", "old.xml"],
+            "accessionNumber": ["0001-26-000001", "0001-26-000002", "0001-26-000003", "0001-26-000004"],
+            "reportDate": ["2026-09-30", "2026-09-30", "2026-09-30", "2026-06-30"],
         }}
     }
     monkeypatch.setattr("app.holdings.sec_nport._request", lambda _url: json.dumps(payload).encode())
