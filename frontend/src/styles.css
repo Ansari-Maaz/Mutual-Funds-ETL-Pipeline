@@ -348,3 +348,5 @@
 @media(max-width:900px){.pf-completeness{grid-template-columns:1fr}.fund-profile-page{padding:16px}.pf-id-box{margin-left:0}}
 @media(max-width:600px){.pf-id-box{width:100%}.pf-id-box .input{flex:1}.pf-field-grid{grid-template-columns:1fr 1fr}.pf-normalized{grid-template-columns:1fr}}
 .pf-table-note{margin:10px 2px 0;font-size:9px;line-height:1.6;color:#8b9996;max-width:1100px}
+
+.snapshot-notice,.loading-box{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 15px;margin:0 0 16px;border:1px solid var(--line);border-left:3px solid #d6a052;border-radius:8px;background:var(--paper);color:var(--ink);font-size:12px;line-height:1.5}.snapshot-notice b{color:var(--teal);font-weight:700}.snapshot-notice span{color:var(--muted)}.loading-box{border-left-color:#78bfea}
