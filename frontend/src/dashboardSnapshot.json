@@ -1,0 +1,804 @@
+{
+  "capturedAt": "2026-12-23T08:38:17.079733+00:00",
+  "stats": {
+    "fundRecords": 187382,
+    "totalFunds": 187382,
+    "navObservations": 333056,
+    "configuredCountries": 24,
+    "registeredSources": 71,
+    "integratedSources": 46,
+    "lastSuccessfulRunAt": "2026-12-22T22:47:20.519Z"
+  },
+  "sources": [
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 96,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 1,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 37875,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 373,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 47,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 2019,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 14170,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 6429,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 248,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 1486,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": false,
+      "fund_count": 3165,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 28375,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 90,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 3975,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 253,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 33,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 2255,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 6946,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 1346,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 68,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 366,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 11,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 2364,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 1132,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 1895,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 23957,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 49,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 5151,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 1313,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 84,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 726,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 39138,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 1,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 0,
+      "latest_check": {
+        "status": null
+      }
+    },
+    {
+      "assignmentScope": true,
+      "fund_count": 1945,
+      "latest_check": {
+        "status": null
+      }
+    }
+  ],
+  "countries": [
+    {
+      "code": "UAE",
+      "name": "United Arab Emirates",
+      "region": "Other markets",
+      "assignmentScope": true,
+      "fund_count": 0
+    },
+    {
+      "code": "AUS",
+      "name": "Australia",
+      "region": "Asia-Pacific",
+      "assignmentScope": true,
+      "fund_count": 97
+    },
+    {
+      "code": "BRA",
+      "name": "Brazil",
+      "region": "Other markets",
+      "assignmentScope": true,
+      "fund_count": 37875
+    },
+    {
+      "code": "CAN",
+      "name": "Canada",
+      "region": "North America",
+      "assignmentScope": true,
+      "fund_count": 373
+    },
+    {
+      "code": "CHE",
+      "name": "Switzerland",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 2066
+    },
+    {
+      "code": "CHN",
+      "name": "China",
+      "region": "Asia-Pacific",
+      "assignmentScope": true,
+      "fund_count": 14170
+    },
+    {
+      "code": "DEU",
+      "name": "Germany",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 6677
+    },
+    {
+      "code": "DNK",
+      "name": "Denmark",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 1486
+    },
+    {
+      "code": "ESP",
+      "name": "Spain",
+      "region": "Europe",
+      "assignmentScope": false,
+      "fund_count": 3165
+    },
+    {
+      "code": "FRA",
+      "name": "France",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 28465
+    },
+    {
+      "code": "GBR",
+      "name": "United Kingdom",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 4261
+    },
+    {
+      "code": "HKG",
+      "name": "Hong Kong",
+      "region": "Asia-Pacific",
+      "assignmentScope": true,
+      "fund_count": 2255
+    },
+    {
+      "code": "IRL",
+      "name": "Ireland",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 6946
+    },
+    {
+      "code": "ITA",
+      "name": "Italy",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 1414
+    },
+    {
+      "code": "JPN",
+      "name": "Japan",
+      "region": "Asia-Pacific",
+      "assignmentScope": true,
+      "fund_count": 2741
+    },
+    {
+      "code": "KOR",
+      "name": "South Korea",
+      "region": "Asia-Pacific",
+      "assignmentScope": true,
+      "fund_count": 1132
+    },
+    {
+      "code": "LUX",
+      "name": "Luxembourg",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 25901
+    },
+    {
+      "code": "MEX",
+      "name": "Mexico",
+      "region": "North America",
+      "assignmentScope": true,
+      "fund_count": 5151
+    },
+    {
+      "code": "NLD",
+      "name": "Netherlands",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 1397
+    },
+    {
+      "code": "RUS",
+      "name": "Russia",
+      "region": "Other markets",
+      "assignmentScope": true,
+      "fund_count": 0
+    },
+    {
+      "code": "SWE",
+      "name": "Sweden",
+      "region": "Europe",
+      "assignmentScope": true,
+      "fund_count": 726
+    },
+    {
+      "code": "SGP",
+      "name": "Singapore",
+      "region": "Asia-Pacific",
+      "assignmentScope": true,
+      "fund_count": 0
+    },
+    {
+      "code": "TWN",
+      "name": "Taiwan",
+      "region": "Asia-Pacific",
+      "assignmentScope": true,
+      "fund_count": 0
+    },
+    {
+      "code": "USA",
+      "name": "United States",
+      "region": "North America",
+      "assignmentScope": true,
+      "fund_count": 39139
+    },
+    {
+      "code": "ZAF",
+      "name": "South Africa",
+      "region": "Other markets",
+      "assignmentScope": true,
+      "fund_count": 1945
+    }
+  ],
+  "runs": [
+    {
+      "id": "python-334",
+      "status": "succeeded",
+      "requested_at": "2026-12-22T22:47:17.991Z",
+      "finished_at": "2026-12-22T22:47:20.519Z",
+      "source_ids": [
+        "gsfm_unit_prices"
+      ]
+    },
+    {
+      "id": "python-333",
+      "status": "failed",
+      "requested_at": "2026-12-22T22:19:47.241Z",
+      "finished_at": "2026-12-22T22:19:52.155Z",
+      "source_ids": [
+        "gsfm_unit_prices"
+      ]
+    },
+    {
+      "id": "python-332",
+      "status": "succeeded",
+      "requested_at": "2026-12-22T22:19:20.346Z",
+      "finished_at": "2026-12-22T22:19:42.139Z",
+      "source_ids": []
+    },
+    {
+      "id": "python-331",
+      "status": "in progress",
+      "requested_at": "2026-12-22T21:56:53.256Z",
+      "finished_at": null,
+      "source_ids": [
+        "amf_geco"
+      ]
+    },
+    {
+      "id": "python-330",
+      "status": "succeeded",
+      "requested_at": "2026-12-22T21:56:31.692Z",
+      "finished_at": "2026-12-22T21:56:52.771Z",
+      "source_ids": [
+        "cbi_authorised_ucits"
+      ]
+    },
+    {
+      "id": "python-329",
+      "status": "failed",
+      "requested_at": "2026-12-22T21:56:28.119Z",
+      "finished_at": "2026-12-22T21:56:31.296Z",
+      "source_ids": [
+        "fi_sweden_ucits_holdings"
+      ]
+    },
+    {
+      "id": "python-328",
+      "status": "succeeded",
+      "requested_at": "2026-12-22T21:56:15.151Z",
+      "finished_at": "2026-12-22T21:56:27.635Z",
+      "source_ids": [
+        "cnmv_spanish_fund_register"
+      ]
+    },
+    {
+      "id": "python-327",
+      "status": "succeeded",
+      "requested_at": "2026-12-22T20:40:00.825Z",
+      "finished_at": "2026-12-22T21:39:20.143Z",
+      "source_ids": [
+        "sec_open_end_fund_classes"
+      ]
+    }
+  ],
+  "funds": [
+    {
+      "id": 2446801,
+      "name": "Old Mutual Global Sukuk Fund",
+      "country": "IRL",
+      "sourceId": "cbi_authorised_ucits",
+      "currency": "EUR"
+    },
+    {
+      "id": 2446997,
+      "name": "PIMCO Fixed Income Target 2032 Fund",
+      "country": "IRL",
+      "sourceId": "cbi_authorised_ucits",
+      "currency": "EUR"
+    },
+    {
+      "id": 2447225,
+      "name": "First State Asian Growth Fund",
+      "country": "IRL",
+      "sourceId": "cbi_authorised_ucits",
+      "currency": "EUR"
+    },
+    {
+      "id": 2447226,
+      "name": "First State China Growth Fund",
+      "country": "IRL",
+      "sourceId": "cbi_authorised_ucits",
+      "currency": "EUR"
+    },
+    {
+      "id": 2447227,
+      "name": "First State Indian Subcontinent Fund",
+      "country": "IRL",
+      "sourceId": "cbi_authorised_ucits",
+      "currency": "EUR"
+    },
+    {
+      "id": 2447229,
+      "name": "First State Hong Kong Growth Fund",
+      "country": "IRL",
+      "sourceId": "cbi_authorised_ucits",
+      "currency": "EUR"
+    }
+  ]
+}
